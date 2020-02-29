@@ -64,17 +64,17 @@ Cliccando sul periodo si accede ad una pagina che contiene:
 
 ## Informazioni riguardanti
 * Esperienza PCTO:
-  * studente
-  * azienda 
-  * tutor scolastico
-  * periodo(data)
+  * Studente
+  * Azienda 
+  * Tutor scolastico
+  * Periodo(data)
 
 * Esperienza Erasmus:
-  * studente
-  * azienda 
-  * tutor scolastico
-  * periodo(data)
-  * destinazione
+  * Studente
+  * Azienda 
+  * Tutor scolastico
+  * Periodo(data)
+  * Destinazione
 
 ***
 
