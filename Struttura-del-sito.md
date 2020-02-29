@@ -3,6 +3,8 @@
 Vari aspetti da valutare con un sistema 5 stelle.
 Alcuni soggetti che valutano potranno essere anonimi.
 
+***
+
 Tutti gli utenti devono accedere alla propria area riservata.
 
 ## Area riservata studente:
@@ -15,47 +17,48 @@ Ogni periodo è visualizzato mediante un riquadro, che contiene:
 
 Cliccando sul periodo si accede ad una pagina che contiene:
  * Una linea di progressione del periodo
-Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
-Informazioni generali sui soggetti coinvolti
+   Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
+ * Informazioni generali sui soggetti coinvolti
 
 
 ## Area riservata azienda:
 L'esperienza è suddivisa per studente
 
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
- * studente
- * periodo(data)
+ * Studente
+ * Periodo (data)
  * Tutor scolastico
+
 Cliccando sul periodo si accede ad una pagina che contiene:
  * Una linea di progressione del periodo
-Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
-Informazioni generali sui soggetti coinvolti
+   Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
+ * Informazioni generali sui soggetti coinvolti
 
 ## Area riservata docente:
-vede:
- * creazione di un periodo
- * vecchi periodi
+Vede:
+ * Creazione di un periodo
+ * Vecchi periodi
 
-L'esperienza è suddivisa per studente
+L'esperienza è suddivisa per studente.
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
- * studente
- * periodo(data)
- * azienda
- * Tipo di esperienza (PCTO, Erasmus)
-se erasmus, anche l agenzia
-Cliccando sul periodo si accede ad una pagina che contiene:
- * Una linea di progressione del periodo
-Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
-Informazioni generali sui soggetti coinvolti
+ * Studente
+ * Periodo (data)
+ * Azienda
+ * Tipo di esperienza (PCTO, Erasmus) -> se erasmus, anche l'agenzia
+   Cliccando sul periodo si accede ad una pagina che contiene:
+   * Una linea di progressione del periodo
+     Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
+   * Informazioni generali sui soggetti coinvolti
 
 
 ## Area riservata agenzia:
 L'esperienza è suddivisa per periodo(data)
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
- * periodo(data)
-Cliccando sul periodo si accede ad una pagina che contiene:
- * Una linea di progressione del periodo
-Informazioni generali sui soggetti coinvolti
+ * Periodo (data) -> Cliccando sul periodo si accede ad una pagina che contiene:
+   * Una linea di progressione del periodo
+   * Informazioni generali sui soggetti coinvolti
+
+***
 
 ## Informazioni riguardanti
 * Esperienza PCTO:
@@ -70,6 +73,8 @@ Informazioni generali sui soggetti coinvolti
   * tutor scolastico
   * periodo(data)
   * destinazione
+
+***
 
 Differenza tra soggetto e utente:
 Il soggetto è un’entità che può venire valutato e/o può valutare, mentre
