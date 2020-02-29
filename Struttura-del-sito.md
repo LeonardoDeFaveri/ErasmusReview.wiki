@@ -1,8 +1,10 @@
 # Struttura del sito
 ## struttura della valutazione:
-Vari aspetti da valutare con un sistema 5 stelle.\n
-Alcuni soggetti che valutano potranno essere anonimi.\n
-Tutti gli utenti devono accedere alla propria area riservata.
+Vari aspetti da valutare con un sistema 5 stelle.
+
+Alcuni soggetti che valutano potranno essere anonimi.  
+
+Tutti gli utenti devono accedere alla propria area riservata.  
 
 ## Area riservata studente:
 L’esperienza è suddivisa per azienda.
@@ -42,7 +44,8 @@ Ogni periodo è visualizzato mediante un riquadro, che contiene:
  * Periodo (data)
  * Azienda
  * Tipo di esperienza (PCTO, Erasmus) -> se erasmus, anche l'agenzia
-   Cliccando sul periodo si accede ad una pagina che contiene:
+
+Cliccando sul periodo si accede ad una pagina che contiene:
    * Una linea di progressione del periodo
      Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
    * Informazioni generali sui soggetti coinvolti
@@ -51,7 +54,9 @@ Ogni periodo è visualizzato mediante un riquadro, che contiene:
 ## Area riservata agenzia:
 L'esperienza è suddivisa per periodo(data)
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
- * Periodo (data) -> Cliccando sul periodo si accede ad una pagina che contiene:
+ * Periodo (data)
+
+Cliccando sul periodo si accede ad una pagina che contiene:
    * Una linea di progressione del periodo
    * Informazioni generali sui soggetti coinvolti
 
