@@ -99,5 +99,3 @@ l’utente è qualcuno che è registrato nel sito e che può effettuare operazio
  * Agenzia
  * Azienda
  * Studente
-
-Ogni soggetto che valuta/viene valutato avrà il proprio account.
