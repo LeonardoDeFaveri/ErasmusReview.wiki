@@ -8,6 +8,7 @@ Tutti gli utenti devono accedere alla propria area riservata.
 
 ## Area riservata studente:
 L’esperienza è suddivisa per azienda.
+
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
  * Classe e periodo (data)
  * Azienda
@@ -39,6 +40,7 @@ Vede:
  * Vecchi periodi
 
 L'esperienza è suddivisa per studente.
+
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
  * Studente
  * Periodo (data)
@@ -52,7 +54,8 @@ Cliccando sul periodo si accede ad una pagina che contiene:
 
 
 ## Area riservata agenzia:
-L'esperienza è suddivisa per periodo(data)
+L'esperienza è suddivisa per periodo(data).
+
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
  * Periodo (data)
 
@@ -78,18 +81,18 @@ Cliccando sul periodo si accede ad una pagina che contiene:
 
 ***
 
-Differenza tra soggetto e utente:
+## Differenza tra soggetto e utente:
 Il soggetto è un’entità che può venire valutato e/o può valutare, mentre
 l’utente è qualcuno che è registrato nel sito e che può effettuare operazioni
 
-Soggetti:
+### Soggetti:
  * Studente
  * Docente
  * Agenzia
  * Azienda
  * Famiglia
 
-Utenti:
+### Utenti:
  * Amministratore del sito
  * Amministratore della scuola
  * Docente
