@@ -1,9 +1,7 @@
 # Struttura del sito
 ## struttura della valutazione:
-Vari aspetti da valutare con un sistema 5 stelle.
-
-Alcuni soggetti che valutano potranno essere anonimi.
-
+Vari aspetti da valutare con un sistema 5 stelle.\n
+Alcuni soggetti che valutano potranno essere anonimi.\n
 Tutti gli utenti devono accedere alla propria area riservata.
 
 ## Area riservata studente:
