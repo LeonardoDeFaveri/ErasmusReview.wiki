@@ -36,19 +36,18 @@ Cliccando sul periodo si accede ad una pagina che contiene:
 
 ## Area riservata docente:
 Vede:
- * Creazione di un periodo
- * Vecchi periodi
+ * Creazione di un percorso
+ * Vecchi percorsi
 
 L'esperienza è suddivisa per studente.
 
-Ogni periodo è visualizzato mediante un riquadro, che contiene:
- * Studente
+Ogni percorso è visualizzato mediante un riquadro, che contiene:
+ * Classe
  * Periodo (data)
- * Azienda
  * Tipo di esperienza (PCTO, Erasmus) -> se erasmus, anche l'agenzia
 
-Cliccando sul periodo si accede ad una pagina che contiene:
-   * Una linea di progressione del periodo
+Cliccando sul percorso si accede ad una pagina che contiene:
+   * Una linea di progressione del percorso
      Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
    * Informazioni generali sui soggetti coinvolti
 
