@@ -10,12 +10,12 @@ Tutti gli utenti devono accedere alla propria area riservata.
 L’esperienza è suddivisa per azienda.
 
 Ogni periodo è visualizzato mediante un riquadro, che contiene:
- * Classe e periodo (data)
+ * Classe e percorso(data)
  * Azienda
  * Tutor scolastico
  * Tipo di esperienza (PCTO, Erasmus)
 
-Cliccando sul periodo si accede ad una pagina che contiene:
+Cliccando sul percorso si accede ad una pagina che contiene:
  * Una linea di progressione del periodo
    Al termine potrà effettuare le valutazioni e vedere le valutazioni ricevute
  * Informazioni generali sui soggetti coinvolti
@@ -24,9 +24,9 @@ Cliccando sul periodo si accede ad una pagina che contiene:
 ## Area riservata azienda:
 L'esperienza è suddivisa per studente
 
-Ogni periodo è visualizzato mediante un riquadro, che contiene:
+Ogni percorso è visualizzato mediante un riquadro, che contiene:
  * Studente
- * Periodo (data)
+ * percorso(data)
  * Tutor scolastico
 
 Cliccando sul periodo si accede ad una pagina che contiene:
@@ -53,9 +53,9 @@ Cliccando sul percorso si accede ad una pagina che contiene:
 
 
 ## Area riservata agenzia:
-L'esperienza è suddivisa per periodo(data).
+L'esperienza è suddivisa per percorso (data).
 
-Ogni periodo è visualizzato mediante un riquadro, che contiene:
+Ogni percorso è visualizzato mediante un riquadro, che contiene:
  * Periodo (data)
 
 Cliccando sul periodo si accede ad una pagina che contiene:
@@ -69,13 +69,13 @@ Cliccando sul periodo si accede ad una pagina che contiene:
   * Studente
   * Azienda 
   * Tutor scolastico
-  * Periodo(data)
+  * Percorso(data)
 
 * Esperienza Erasmus:
   * Studente
   * Azienda 
   * Tutor scolastico
-  * Periodo(data)
+  * ?ercorso(data)
   * Destinazione
 
 ***
