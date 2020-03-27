@@ -1,4 +1,5 @@
 # Codici di errore
+## Significato dei codici di errore
 1. Si sta tentando di accedere ad una pagina senza aver eseguito l'accesso o avendo eseguito l'accesso con un utente del tipo sbagliato.
 
 **Esempio**
