@@ -3,6 +3,6 @@
 **Esempio**
 Tentare di accedere alla pagina homeStudente.php senza aver eseguito l'accesso o avendolo fatto con un utente di un tipo diverso da _studente_
 
-2.C'è stato un errore durante l'esecuzione di una query al database.
+2. C'è stato un errore durante l'esecuzione di una query al database.
 **Esempio**
 Mentre si tenta di cambiare la password, il processo fallisce, per qualche ragione
