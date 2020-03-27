@@ -1,1 +1,2 @@
-Welcome to the ErasmusAdvisor wiki!
+# ErasmusAdvisor
+Progetto per la recensione degli aspetti legati alle esperieze di PCTO ed Erasmus.
