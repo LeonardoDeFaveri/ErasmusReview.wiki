@@ -75,7 +75,7 @@ Cliccando sul periodo si accede ad una pagina che contiene:
   * Studente
   * Azienda 
   * Tutor scolastico
-  * ?ercorso(data)
+  * Percorso(data)
   * Destinazione
 
 ***
