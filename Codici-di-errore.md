@@ -9,3 +9,8 @@ Tentare di accedere alla pagina homeStudente.php senza aver eseguito l'accesso o
 
 **Esempio**
 Mentre si tenta di cambiare la password, il processo fallisce, per qualche ragione
+
+3. Si sta tentando di visualizzare le informazioni per un oggetto che non esiste
+
+**Esempio**
+Tentare di visualizzare le informazioni su un percorso che non esiste; l'id specificato nell'URL è sbagliato
