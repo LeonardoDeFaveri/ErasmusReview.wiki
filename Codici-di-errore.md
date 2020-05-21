@@ -14,3 +14,8 @@ Mentre si tenta di cambiare la password, il processo fallisce, per qualche ragio
 
 **Esempio**
 Tentare di visualizzare le informazioni su un percorso che non esiste; l'id specificato nell'URL è sbagliato
+
+4. Si sta tentando di eseguire un'operazione vietata
+
+**Esempio**
+Tentare di compilare una scheda con un utente per il quale non esistono modelli di riferimento
